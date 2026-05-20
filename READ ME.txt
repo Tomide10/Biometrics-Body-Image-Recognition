@@ -1,0 +1,4 @@
+To run the system, run the Evaluator.py file.
+You will need change the master folder variable in Extractor.py to a suitable path for the system to work.
+Make sure that the folders listed below it exist and that the training folder and test folder contain the respective datasets.
+
